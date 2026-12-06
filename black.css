@@ -35,3 +35,14 @@
 #itemDetailPage:has(.detailImageContainer .card .cardImageIcon.album) {
     background: linear-gradient(180deg, rgba(0, 0, 0, .35) 60%, rgba(0, 0, 0, .7)) !important;
 }
+
+/* Startseite und Seiten mit Reitern: ElegantFin deckt das Hintergrundbild
+   zu 90 % ab; auf 55 % gesenkt, damit es sichtbar wird. Das scharfe Bild
+   (:after) wieder einblenden, nicht nur die verschwommene Version. */
+.withSectionTabs .backgroundContainer.withBackdrop {
+    opacity: .55 !important;
+}
+
+.layout-desktop .withSectionTabs .backdropImage:after {
+    opacity: 1 !important;
+}
