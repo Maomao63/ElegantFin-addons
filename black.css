@@ -20,7 +20,7 @@
     --headerColorGradientAlt: linear-gradient(180deg, rgba(0, 0, 0, 1), 70%, transparent);
 }
 
-html, body, .backgroundContainer {
+html, body {
     background-color: #000;
 }
 
@@ -30,4 +30,12 @@ html, body, .backgroundContainer {
 
 .layout-tv .backgroundContainer.withBackdrop {
     background: linear-gradient(0deg, #000, 45%, rgba(0, 0, 0, .95));
+}
+
+/* Folgen- (und Album-)Seiten: ElegantFin legt hier eine fast deckende Flaeche
+   (85 %) ueber die ganze Seite, dadurch ist das Hintergrundbild kaum zu sehen.
+   Nur leicht abdunkeln, damit es wie bei Filmen/Serien durchscheint. */
+#itemDetailPage:has(.detailImageContainer .card.backdropCard),
+#itemDetailPage:has(.detailImageContainer .card .cardImageIcon.album) {
+    background: linear-gradient(180deg, rgba(0, 0, 0, .35) 60%, rgba(0, 0, 0, .7)) !important;
 }
