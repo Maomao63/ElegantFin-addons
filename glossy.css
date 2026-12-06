@@ -94,7 +94,7 @@ header.MuiAppBar-root {
         linear-gradient(180deg, rgba(255, 255, 255, .10) 0%, rgba(255, 255, 255, .03) 48%, transparent 52%),
         radial-gradient(120% 140% at 50% 0%, #3a3a3a 0%, #2d2d2d 35%, #202020 65%, #141414 100%) !important;
     border: 1px solid #333 !important;
-    box-shadow: 0 1px 0 #ffffff12 inset, 0 6px 16px #00000066 !important;
+    box-shadow: 0 1px 0 #ffffff12 inset !important;
 }
 
 .headerTabs.sectionTabs .emby-tab-button:hover {
@@ -105,7 +105,7 @@ header.MuiAppBar-root {
 .headerTabs.sectionTabs .emby-tab-button-active {
     color: #fff !important;
     border-color: #6a6a6a !important;
-    box-shadow: 0 1px 0 #ffffff26 inset, 0 0 0 1px #ffffff14, 0 6px 16px #00000066 !important;
+    box-shadow: 0 1px 0 #ffffff26 inset, 0 0 0 1px #ffffff14 !important;
 }
 
 /* Kraeftigere Schrift: Jellyfin setzt Text auf 70 % Weiss */
