@@ -10,6 +10,7 @@ Selbst gehostete CSS-Dateien für das Jellyfin-Custom-CSS (über GitHub Pages).
 | `hide-forgotpassword.css` | Knopf "Passwort vergessen" ausblenden |
 | `black.css` | Schwarzer statt bläulicher Hintergrund, Leisten und Rahmen neutral grau |
 | `glossy.css` | "Black Glossy" im Stil von theme.park "Dark": grauer Verlauf mit dezentem Glanz und leichter Marmorierung, durchsichtige Kopfzeile, glänzende Reiter-Knöpfe (nach `black.css` einbinden) |
+| `login.css` + `login-bg.jpg` | Login-Seite mit eigenem Hintergrund (Manga-/Kino-Collage, cyan/lila, KI-generiert), Anmeldekasten als dunkles Glas |
 | `square-posters.css` | Eckige Poster/Karten statt abgerundeter Kanten (Buttons und runde Darsteller-Fotos bleiben) |
 
 ## Einbinden (Jellyfin → Dashboard → Allgemein → Custom CSS)
@@ -22,6 +23,7 @@ Selbst gehostete CSS-Dateien für das Jellyfin-Custom-CSS (über GitHub Pages).
 @import url("https://maomao63.github.io/ElegantFin-addons/square-posters.css?v=1");
 @import url("https://maomao63.github.io/ElegantFin-addons/black.css?v=1");
 @import url("https://maomao63.github.io/ElegantFin-addons/glossy.css?v=1");
+@import url("https://maomao63.github.io/ElegantFin-addons/login.css?v=1");
 ```
 
 Nach einer Änderung an einer Datei `?v=` hochzählen, damit Browser die neue Version laden.

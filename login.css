@@ -1,0 +1,29 @@
+/* Login-Seite: eigenes Hintergrundbild (Manga-/Kino-Collage, cyan/lila),
+   Anmeldekasten als dunkles Glas, damit er gut lesbar bleibt.
+   Nach elegantfin.css (und black.css/glossy.css) einbinden. */
+:root {
+    --loginPageBgUrl: url("https://maomao63.github.io/ElegantFin-addons/login-bg.jpg");
+}
+
+#loginPage {
+    background:
+        radial-gradient(ellipse 38% 60% at 50% 55%, rgba(0, 0, 0, .55), transparent 75%),
+        linear-gradient(to bottom, rgba(0, 0, 0, .35), rgba(0, 0, 0, .55)),
+        var(--loginPageBgUrl) center / cover no-repeat !important;
+}
+
+#loginPage .padded-left.padded-right.padded-bottom-page {
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, .07) 0%, rgba(255, 255, 255, .02) 40%, transparent 60%),
+        rgba(10, 10, 10, .72) !important;
+    border: 1px solid #333;
+    border-radius: 0;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 1px 0 #ffffff14 inset, 0 20px 50px #000000aa;
+}
+
+.manualLoginForm::before,
+.visualLoginForm::before {
+    text-shadow: 0 2px 12px #000;
+}
