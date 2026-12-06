@@ -9,7 +9,7 @@ Selbst gehostete CSS-Dateien für das Jellyfin-Custom-CSS (über GitHub Pages).
 | `show-homebutton.css` | Home-Knopf in der Kopfzeile wieder anzeigen |
 | `hide-forgotpassword.css` | Knopf "Passwort vergessen" ausblenden |
 | `black.css` | Schwarzer statt bläulicher Hintergrund, Leisten und Rahmen neutral grau |
-| `glossy.css` | "Black Glossy": Glanz auf dem Hintergrund, Glasschimmer auf Karten, Glas-Kopfzeile (nach `black.css` einbinden) |
+| `glossy.css` | "Black Glossy" im Stil von theme.park "Dark": grauer Verlauf mit dezentem Glanz, graue Kopfzeile und Rahmen (nach `black.css` einbinden) |
 | `square-posters.css` | Eckige Poster/Karten statt abgerundeter Kanten (Buttons und runde Darsteller-Fotos bleiben) |
 
 ## Einbinden (Jellyfin → Dashboard → Allgemein → Custom CSS)

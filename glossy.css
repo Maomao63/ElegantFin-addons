@@ -1,38 +1,61 @@
-/* "Black Glossy": Glanz auf schwarzem Hintergrund, Glasschimmer auf Karten,
-   mattes Glas in der Kopfzeile. Gedacht zusammen mit black.css (danach einbinden). */
+/* "Black Glossy" im Stil des theme.park-Themes "Dark" (wie in uppollo):
+   dunkelgrauer Verlauf von oben Mitte nach Schwarz, dezenter Glanz
+   (Lichtschein oben + schraeger Streifen), graue Kopfzeile/Rahmen/Kaesten.
+   Nach black.css einbinden. */
+:root {
+    --tpGlow:
+        linear-gradient(115deg, transparent 0%, transparent 38%, rgba(255, 255, 255, .025) 46%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .025) 54%, transparent 62%, transparent 100%),
+        radial-gradient(90% 45% at 50% 0%, rgba(255, 255, 255, .095), rgba(255, 255, 255, .032) 45%, transparent 70%),
+        radial-gradient(circle at 50% 0%, #3a3a3a 0%, #2d2d2d 25%, #202020 50%, #141414 75%, #000 100%);
+    --headerColor: rgba(20, 20, 20, .82);
+    --drawerColor: rgba(20, 20, 20, .92);
+    --borderColor: #4d4d4d;
+    --darkerBorderColor: #333;
+    --selectorBackgroundColor: #2d2d2d;
+    --selectorBackgroundColorAlpha: rgba(45, 45, 45, .6);
+}
+
 html {
     background: #000 !important;
 }
 
 .backgroundContainer:not(.withBackdrop),
 .backdropContainer {
-    background:
-        radial-gradient(120% 60% at 50% -10%, rgba(255, 255, 255, .14), rgba(255, 255, 255, .04) 40%, transparent 65%),
-        linear-gradient(180deg, #1a1a1a 0%, #050505 45%, #000 100%) !important;
+    background: var(--tpGlow) !important;
+    background-attachment: fixed !important;
 }
 
+/* Startseite/Reiter: Verlauf als Abdeckung ueber dem Hintergrundbild
+   (Deckkraft 55 % kommt aus black.css) */
 .withSectionTabs .backgroundContainer.withBackdrop {
-    background:
-        radial-gradient(120% 60% at 50% -10%, rgba(255, 255, 255, .10), transparent 60%),
-        linear-gradient(180deg, rgba(10, 10, 10, .6), #000 85%) !important;
+    background: var(--tpGlow) !important;
 }
 
-/* Karten: tieferer Schatten, feiner heller Rand, Glanzstreifen oben links */
-.cardScalable {
-    box-shadow: 0 10px 24px rgba(0, 0, 0, .8), 0 0 0 1px rgba(255, 255, 255, .06) !important;
+.backgroundContainer.withBackdrop {
+    background: linear-gradient(0deg, #000, 45%, rgba(20, 20, 20, .25));
 }
 
-.cardScalable::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    z-index: 2;
-    background: linear-gradient(155deg, rgba(255, 255, 255, .18) 0%, rgba(255, 255, 255, .05) 28%, transparent 42%);
-}
-
-/* Kopfzeile: mattes dunkles Glas */
 .skinHeader {
-    background: linear-gradient(180deg, rgba(40, 40, 40, .55), rgba(0, 0, 0, 0)) !important;
-    backdrop-filter: blur(10px);
+    background: color-mix(in srgb, #141414 82%, transparent) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #333;
+}
+
+.mainDrawer,
+.MuiDrawer-paper {
+    background: linear-gradient(135deg, #3a3a3a 0%, #202020 50%, #000 100%) !important;
+    border-right: 1px solid #333 !important;
+}
+
+.cardScalable {
+    border-color: #333 !important;
+    box-shadow: 0 1px 0 #ffffff08 inset, 0 10px 30px #00000066 !important;
+}
+
+.visualCardBox,
+.paperList,
+.detailsGroupItem,
+.itemDetailsGroup {
+    background: #1c1c1c !important;
+    border-color: #333 !important;
 }
