@@ -71,3 +71,37 @@ header.MuiAppBar-root {
     background: #1c1c1c !important;
     border-color: #333 !important;
 }
+
+/* Leichte Marmorierung (im CSS erzeugt, keine Bilddatei) */
+.backgroundContainer:not(.withBackdrop)::before,
+.backdropContainer::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'%3E%3Cfilter id='m' x='0' y='0' width='100%' height='100%'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0022 0.006' numOctaves='6' seed='11'/%3E%3CfeColorMatrix type='luminanceToAlpha'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='table' tableValues='0 0 0.05 0.7 0.05 0 0 0.35 0 0 0.04 0.55 0.04 0'/%3E%3C/feComponentTransfer%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%' height='100%' filter='url(%23m)'/%3E%3C/svg%3E") center / cover no-repeat;
+    opacity: .11;
+    z-index: 0;
+}
+
+/* Reiter-Knoepfe (Startseite / Favoriten / Merkliste): alle in Hintergrundfarbe
+   mit Glanz; der aktive nur mit hellerem Rand und weisser Schrift */
+.headerTabs.sectionTabs .emby-tab-button {
+    color: #ddd !important;
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, .10) 0%, rgba(255, 255, 255, .03) 48%, transparent 52%),
+        radial-gradient(120% 140% at 50% 0%, #3a3a3a 0%, #2d2d2d 35%, #202020 65%, #141414 100%) !important;
+    border: 1px solid #333 !important;
+    box-shadow: 0 1px 0 #ffffff12 inset, 0 6px 16px #00000066 !important;
+}
+
+.headerTabs.sectionTabs .emby-tab-button:hover {
+    border-color: #4d4d4d !important;
+    color: #fff !important;
+}
+
+.headerTabs.sectionTabs .emby-tab-button-active {
+    color: #fff !important;
+    border-color: #6a6a6a !important;
+    box-shadow: 0 1px 0 #ffffff26 inset, 0 0 0 1px #ffffff14, 0 6px 16px #00000066 !important;
+}
