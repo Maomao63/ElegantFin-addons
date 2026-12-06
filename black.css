@@ -1,0 +1,33 @@
+/* Schwarzer statt blaeulicher Hintergrund (ElegantFin).
+   Seite und leere Karten schwarz, Leisten/Menues/Rahmen neutral grau statt blau.
+   Akzentfarben (lila, gruen, rot) bleiben. */
+:root {
+    --darkerGradientPoint: #000;
+    --darkerGradientPointAlpha: rgba(0, 0, 0, .85);
+    --lighterGradientPoint: #0a0a0a;
+    --lighterGradientPointAlpha: rgba(10, 10, 10, .85);
+    --headerColor: rgba(18, 18, 18, .8);
+    --drawerColor: rgba(18, 18, 18, .9);
+
+    --borderColor: hsl(0, 0%, 28%);
+    --darkerBorderColor: hsl(0, 0%, 16%);
+
+    --selectorBackgroundColor: rgb(48, 48, 48);
+    --selectorBackgroundColorAlpha: rgba(48, 48, 48, .5);
+    --tableBodyColor: rgb(24 24 24 / 1);
+
+    --headerColorGradient: linear-gradient(180deg, rgba(0, 0, 0, .95) 30%, 55%, transparent 90%);
+    --headerColorGradientAlt: linear-gradient(180deg, rgba(0, 0, 0, 1), 70%, transparent);
+}
+
+html, body, .backgroundContainer {
+    background-color: #000;
+}
+
+.backgroundContainer.withBackdrop {
+    background: linear-gradient(0deg, #000, 45%, rgba(0, 0, 0, .25));
+}
+
+.layout-tv .backgroundContainer.withBackdrop {
+    background: linear-gradient(0deg, #000, 45%, rgba(0, 0, 0, .95));
+}
