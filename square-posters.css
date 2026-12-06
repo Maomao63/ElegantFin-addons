@@ -1,0 +1,7 @@
+/* Eckige Poster/Karten statt abgerundeter Kanten (nur Bilder, keine Buttons).
+   Darsteller-Fotos (rund) bleiben unveraendert. */
+.cardScalable:not(#castCollapsible .cardScalable, #guestCastContent .cardScalable),
+.visualCardBox,
+.cardScalable+.itemSelectionPanel .checkboxOutline.multiSelectCheckboxOutline {
+    border-radius: 0 !important;
+}
