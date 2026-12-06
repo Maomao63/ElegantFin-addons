@@ -1,0 +1,38 @@
+/* "Black Glossy": Glanz auf schwarzem Hintergrund, Glasschimmer auf Karten,
+   mattes Glas in der Kopfzeile. Gedacht zusammen mit black.css (danach einbinden). */
+html {
+    background: #000 !important;
+}
+
+.backgroundContainer:not(.withBackdrop),
+.backdropContainer {
+    background:
+        radial-gradient(120% 60% at 50% -10%, rgba(255, 255, 255, .14), rgba(255, 255, 255, .04) 40%, transparent 65%),
+        linear-gradient(180deg, #1a1a1a 0%, #050505 45%, #000 100%) !important;
+}
+
+.withSectionTabs .backgroundContainer.withBackdrop {
+    background:
+        radial-gradient(120% 60% at 50% -10%, rgba(255, 255, 255, .10), transparent 60%),
+        linear-gradient(180deg, rgba(10, 10, 10, .6), #000 85%) !important;
+}
+
+/* Karten: tieferer Schatten, feiner heller Rand, Glanzstreifen oben links */
+.cardScalable {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .8), 0 0 0 1px rgba(255, 255, 255, .06) !important;
+}
+
+.cardScalable::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+    background: linear-gradient(155deg, rgba(255, 255, 255, .18) 0%, rgba(255, 255, 255, .05) 28%, transparent 42%);
+}
+
+/* Kopfzeile: mattes dunkles Glas */
+.skinHeader {
+    background: linear-gradient(180deg, rgba(40, 40, 40, .55), rgba(0, 0, 0, 0)) !important;
+    backdrop-filter: blur(10px);
+}

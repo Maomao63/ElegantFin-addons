@@ -9,6 +9,7 @@ Selbst gehostete CSS-Dateien für das Jellyfin-Custom-CSS (über GitHub Pages).
 | `show-homebutton.css` | Home-Knopf in der Kopfzeile wieder anzeigen |
 | `hide-forgotpassword.css` | Knopf "Passwort vergessen" ausblenden |
 | `black.css` | Schwarzer statt bläulicher Hintergrund, Leisten und Rahmen neutral grau |
+| `glossy.css` | "Black Glossy": Glanz auf dem Hintergrund, Glasschimmer auf Karten, Glas-Kopfzeile (nach `black.css` einbinden) |
 | `square-posters.css` | Eckige Poster/Karten statt abgerundeter Kanten (Buttons und runde Darsteller-Fotos bleiben) |
 
 ## Einbinden (Jellyfin → Dashboard → Allgemein → Custom CSS)
@@ -20,6 +21,7 @@ Selbst gehostete CSS-Dateien für das Jellyfin-Custom-CSS (über GitHub Pages).
 @import url("https://maomao63.github.io/ElegantFin-addons/hide-forgotpassword.css?v=1");
 @import url("https://maomao63.github.io/ElegantFin-addons/square-posters.css?v=1");
 @import url("https://maomao63.github.io/ElegantFin-addons/black.css?v=1");
+@import url("https://maomao63.github.io/ElegantFin-addons/glossy.css?v=1");
 ```
 
 Nach einer Änderung an einer Datei `?v=` hochzählen, damit Browser die neue Version laden.
