@@ -18,3 +18,27 @@
 #guestCastContent .card .cardScalable {
     border-radius: 50% !important;
 }
+
+/* Merkliste (Watchlist-Plugin): Poster eckig und so gross wie die
+   Jellyfin-Karten auf der Startseite (statt fest 150-165 px) */
+.wlPoster {
+    border-radius: 0 !important;
+}
+
+.wlGrid.wlRow > .wlCard {
+    width: clamp(150px, 13.4vw, 300px) !important;
+}
+
+.wlGrid:not(.wlRow) {
+    grid-template-columns: repeat(auto-fill, minmax(clamp(150px, 13.4vw, 300px), 1fr)) !important;
+}
+
+@media (max-width: 600px) {
+    .wlGrid.wlRow > .wlCard {
+        width: 110px !important;
+    }
+
+    .wlGrid:not(.wlRow) {
+        grid-template-columns: repeat(auto-fill, minmax(105px, 1fr)) !important;
+    }
+}

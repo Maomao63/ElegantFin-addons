@@ -11,7 +11,7 @@ Selbst gehostete CSS-Dateien für das Jellyfin-Custom-CSS (über GitHub Pages).
 | `black.css` | Schwarzer statt bläulicher Hintergrund, Leisten und Rahmen neutral grau |
 | `glossy.css` | "Black Glossy" im Stil von theme.park "Dark": grauer Verlauf mit dezentem Glanz und leichter Marmorierung, durchsichtige Kopfzeile, glänzende Reiter-Knöpfe (nach `black.css` einbinden) |
 | `login.css` + `login-bg.jpg` | Login-Seite mit eigenem Hintergrund (Manga-/Kino-Collage, cyan/lila, KI-generiert), Anmeldekasten als dunkles Glas |
-| `square-posters.css` | Eckige Poster/Karten statt abgerundeter Kanten (Buttons und runde Darsteller-Fotos bleiben) |
+| `square-posters.css` | Eckige Poster/Karten statt abgerundeter Kanten (Buttons und runde Darsteller-Fotos bleiben), auch in der Merkliste (Watchlist-Plugin) mit Postergröße wie auf der Startseite |
 
 ## Einbinden (Jellyfin → Dashboard → Allgemein → Custom CSS)
 
