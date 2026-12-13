@@ -31,3 +31,6 @@ Nach einer Änderung an einer Datei `?v=` hochzählen, damit Browser die neue Ve
 ## Lizenz
 
 ElegantFin steht unter der GPL-2.0 (siehe `LICENSE`), Quelle: https://github.com/lscambo13/ElegantFin
+
+## Silo
+`silo-login-bg.webp`: dasselbe Login-Hintergrundbild fuer Silo (Einstellungen -> Anmeldehintergrund), auf 2560x1440 hochskaliert, die Abdunklung aus `login.css` ist ins Bild eingerechnet (Silo erlaubt kein eigenes CSS).
