@@ -21,7 +21,9 @@ html {
     background: #000 !important;
 }
 
-.backgroundContainer:not(.withBackdrop),
+/* Nicht beim Abspielen: Jellyfin macht den Hintergrund dann durchsichtig
+   (backgroundContainer-transparent), sonst verdeckt er das Video. */
+.backgroundContainer:not(.withBackdrop):not(.backgroundContainer-transparent),
 .backdropContainer {
     background: var(--tpGlow) !important;
     background-attachment: fixed !important;
@@ -75,7 +77,7 @@ header.MuiAppBar-root {
 }
 
 /* Leichte Marmorierung (im CSS erzeugt, keine Bilddatei) */
-.backgroundContainer:not(.withBackdrop)::before,
+.backgroundContainer:not(.withBackdrop):not(.backgroundContainer-transparent)::before,
 .backdropContainer::after {
     content: "";
     position: fixed;
